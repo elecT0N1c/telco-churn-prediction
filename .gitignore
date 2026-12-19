@@ -1,2 +1,7 @@
 /data/
 /.idea/
+/.venv/
+/logs/
+/runs/
+__pycache__/
+*.py[cod]

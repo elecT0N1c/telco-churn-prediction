@@ -1,0 +1,16 @@
+[paths]
+dataset = "data/WA_Fn-UseC_-Telco-Customer-Churn.csv"
+logs = "logs"
+runs = "runs"
+
+[training]
+random_seed = 42
+test_size = 0.20
+
+[model]
+solver = "lbfgs"
+C = 1.0
+max_iter = 1000
+
+[logging]
+level = "INFO"
