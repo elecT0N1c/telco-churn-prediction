@@ -1,0 +1,36 @@
+{
+  "selection_metric": "mean_validation_roc_auc",
+  "training_partition_rows": 5634,
+  "candidates_evaluated": 36,
+  "candidate": 21,
+  "best_params": {
+    "C": 100.0,
+    "class_weight": null,
+    "l1_ratio": 0.0,
+    "solver": "liblinear"
+  },
+  "penalty": "L2",
+  "max_iter": 1000,
+  "metrics": {
+    "roc_auc": {
+      "mean": 0.8456743002917367,
+      "sample_std": 0.010611939801438146
+    },
+    "accuracy": {
+      "mean": 0.8036936111999824,
+      "sample_std": 0.012155277901388017
+    },
+    "precision": {
+      "mean": 0.655478594454773,
+      "sample_std": 0.031820036865961396
+    },
+    "recall": {
+      "mean": 0.5511705685618729,
+      "sample_std": 0.02333959374229823
+    },
+    "f1": {
+      "mean": 0.5984462877928974,
+      "sample_std": 0.02132732341875209
+    }
+  }
+}

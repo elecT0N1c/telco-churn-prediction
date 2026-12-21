@@ -1,0 +1,119 @@
+{
+  "dataset_sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+  "used_partition": "train",
+  "input_split": "runs\\feature-split-20261219T133115Z-29d279e7\\split_membership.csv",
+  "training_rows": 5634,
+  "training_churned": 1495,
+  "positive_label": "Yes",
+  "feature_count": 43,
+  "intercept": -0.44699602403347977,
+  "selected_threshold": 0.34155013922105065,
+  "best_parameters": {
+    "C": 100.0,
+    "class_weight": null,
+    "l1_ratio": 0.0,
+    "solver": "liblinear"
+  },
+  "fixed_parameters": {
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "max_iter": 1000,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": 42,
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "iterations": [
+    7
+  ],
+  "numeric_scaling": {
+    "tenure": {
+      "mean": 32.48509052183174,
+      "standard_deviation": 24.56656301538815,
+      "median_for_missing": 29.0
+    },
+    "MonthlyCharges": {
+      "mean": 64.92996095136671,
+      "standard_deviation": 30.13543057600663,
+      "median_for_missing": 70.5
+    },
+    "TotalCharges": {
+      "mean": 2299.33468228612,
+      "standard_deviation": 2279.001996496138,
+      "median_for_missing": 1394.925
+    }
+  },
+  "contract_reference_for_interactions": "Month-to-month",
+  "contract_slopes": [
+    {
+      "contract": "Month-to-month",
+      "category_coefficient": 0.8196333869281307,
+      "contrast_to_month_to_month_at_centered_numeric_values": 0.0,
+      "tenure_coefficient_per_standard_deviation": -1.3014573929791045,
+      "MonthlyCharges_coefficient_per_standard_deviation": -0.4399453063942604
+    },
+    {
+      "contract": "One year",
+      "category_coefficient": -0.025797175741349623,
+      "contrast_to_month_to_month_at_centered_numeric_values": -0.8454305626694804,
+      "tenure_coefficient_per_standard_deviation": -0.7300993797982245,
+      "MonthlyCharges_coefficient_per_standard_deviation": -0.46049670808310145
+    },
+    {
+      "contract": "Two year",
+      "category_coefficient": -1.2408322352203545,
+      "contrast_to_month_to_month_at_centered_numeric_values": -2.0604656221484854,
+      "tenure_coefficient_per_standard_deviation": -0.3081852752529669,
+      "MonthlyCharges_coefficient_per_standard_deviation": -0.7069921446845127
+    }
+  ],
+  "coefficient_table_in_model_order": [
+    "numeric__tenure",
+    "numeric__MonthlyCharges",
+    "numeric__TotalCharges",
+    "categorical__SeniorCitizen_0",
+    "categorical__SeniorCitizen_1",
+    "categorical__Partner_No",
+    "categorical__Partner_Yes",
+    "categorical__Dependents_No",
+    "categorical__Dependents_Yes",
+    "categorical__InternetService_DSL",
+    "categorical__InternetService_Fiber optic",
+    "categorical__InternetService_No",
+    "categorical__OnlineSecurity_No",
+    "categorical__OnlineSecurity_No internet service",
+    "categorical__OnlineSecurity_Yes",
+    "categorical__OnlineBackup_No",
+    "categorical__OnlineBackup_No internet service",
+    "categorical__OnlineBackup_Yes",
+    "categorical__DeviceProtection_No",
+    "categorical__DeviceProtection_No internet service",
+    "categorical__DeviceProtection_Yes",
+    "categorical__TechSupport_No",
+    "categorical__TechSupport_No internet service",
+    "categorical__TechSupport_Yes",
+    "categorical__StreamingTV_No",
+    "categorical__StreamingTV_No internet service",
+    "categorical__StreamingTV_Yes",
+    "categorical__StreamingMovies_No",
+    "categorical__StreamingMovies_No internet service",
+    "categorical__StreamingMovies_Yes",
+    "categorical__Contract_Month-to-month",
+    "categorical__Contract_One year",
+    "categorical__Contract_Two year",
+    "categorical__PaperlessBilling_No",
+    "categorical__PaperlessBilling_Yes",
+    "categorical__PaymentMethod_Bank transfer (automatic)",
+    "categorical__PaymentMethod_Credit card (automatic)",
+    "categorical__PaymentMethod_Electronic check",
+    "categorical__PaymentMethod_Mailed check",
+    "interaction__tenure_x_Contract_One year",
+    "interaction__tenure_x_Contract_Two year",
+    "interaction__MonthlyCharges_x_Contract_One year",
+    "interaction__MonthlyCharges_x_Contract_Two year"
+  ],
+  "log_file": "logs\\20261221T031125Z-e8b130b0.log"
+}

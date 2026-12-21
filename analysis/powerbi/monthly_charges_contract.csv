@@ -1,0 +1,16 @@
+﻿axis_key,band_key,band_label,band_order,contract_key,contract_label,contract_order,customer_count,high_risk_customer_count,high_risk_rate,actual_churn_customer_count,actual_churn_rate
+monthly_charges,monthly_1,≤25.05,1,Month-to-month,按月合同,1,546,40,0.073260073260073263,117,0.21428571428571427
+monthly_charges,monthly_1,≤25.05,1,One year,一年期合同,2,347,0,0,9,0.025936599423631124
+monthly_charges,monthly_1,≤25.05,1,Two year,两年期合同,3,527,0,0,4,0.0075901328273244783
+monthly_charges,monthly_2,>25.05 至 58.83,2,Month-to-month,按月合同,1,902,437,0.48447893569844791,326,0.36141906873614188
+monthly_charges,monthly_2,>25.05 至 58.83,2,One year,一年期合同,2,250,0,0,17,0.068000000000000005
+monthly_charges,monthly_2,>25.05 至 58.83,2,Two year,两年期合同,3,245,0,0,6,0.024489795918367346
+monthly_charges,monthly_3,>58.83 至 79.10,3,Month-to-month,按月合同,1,866,629,0.7263279445727483,388,0.44803695150115475
+monthly_charges,monthly_3,>58.83 至 79.10,3,One year,一年期合同,2,288,0,0,29,0.10069444444444445
+monthly_charges,monthly_3,>58.83 至 79.10,3,Two year,两年期合同,3,257,0,0,3,0.011673151750972763
+monthly_charges,monthly_4,>79.10 至 94.25,4,Month-to-month,按月合同,1,913,720,0.78860898138006574,476,0.52135815991237677
+monthly_charges,monthly_4,>79.10 至 94.25,4,One year,一年期合同,2,202,10,0.049504950495049507,24,0.11881188118811881
+monthly_charges,monthly_4,>79.10 至 94.25,4,Two year,两年期合同,3,292,0,0,8,0.027397260273972601
+monthly_charges,monthly_5,>94.25,5,Month-to-month,按月合同,1,648,510,0.78703703703703709,348,0.53703703703703709
+monthly_charges,monthly_5,>94.25,5,One year,一年期合同,2,386,33,0.08549222797927461,87,0.22538860103626943
+monthly_charges,monthly_5,>94.25,5,Two year,两年期合同,3,374,0,0,27,0.072192513368983954

@@ -1,0 +1,31 @@
+{
+  "test_count": 1409,
+  "positive_label": "Yes",
+  "accuracy": 0.7636621717530163,
+  "precision": 0.5419222903885481,
+  "recall": 0.7085561497326203,
+  "f1": 0.6141367323290846,
+  "roc_auc": 0.8429383347541916,
+  "confusion_matrix_labels": [
+    "No",
+    "Yes"
+  ],
+  "confusion_matrix": [
+    [
+      811,
+      224
+    ],
+    [
+      109,
+      265
+    ]
+  ],
+  "threshold": 0.34155013922105065,
+  "decision_rule": "churn probability >= threshold",
+  "actual_churned": 374,
+  "predicted_churned": 489,
+  "true_negative": 811,
+  "false_positive": 224,
+  "false_negative": 109,
+  "true_positive": 265
+}

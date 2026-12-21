@@ -1,0 +1,45 @@
+﻿model_column,term_type,source_feature,category,interaction_with,coefficient,exp_coefficient,absolute_coefficient
+(Intercept),intercept,,,,-0.44699602403347977,0.6395464510850235,0.44699602403347977
+numeric__tenure,numeric,tenure,,,-1.3014573929791045,0.27213489639969674,1.3014573929791045
+numeric__MonthlyCharges,numeric,MonthlyCharges,,,-0.43994530639426038,0.64407164672053785,0.43994530639426038
+numeric__TotalCharges,numeric,TotalCharges,,,0.50415430771548297,1.6555848129578863,0.50415430771548297
+categorical__SeniorCitizen_0,categorical,SeniorCitizen,0,,-0.31288611784258774,0.7313331936285562,0.31288611784258774
+categorical__SeniorCitizen_1,categorical,SeniorCitizen,1,,-0.13410990619126475,0.87449394702247085,0.13410990619126475
+categorical__Partner_No,categorical,Partner,No,,-0.24193201055440333,0.78510955490063106,0.24193201055440333
+categorical__Partner_Yes,categorical,Partner,Yes,,-0.20506401347879002,0.81459516967176904,0.20506401347879002
+categorical__Dependents_No,categorical,Dependents,No,,-0.12041024995880865,0.88655665227090708,0.12041024995880865
+categorical__Dependents_Yes,categorical,Dependents,Yes,,-0.32658577407436307,0.72138249647896491,0.32658577407436307
+categorical__InternetService_DSL,categorical,InternetService,DSL,,-0.65070261679703234,0.52167910745853385,0.65070261679703234
+categorical__InternetService_Fiber optic,categorical,InternetService,Fiber optic,,0.52983093168126272,1.6986450972693381,0.52983093168126272
+categorical__InternetService_No,categorical,InternetService,No,,-0.32612433891759668,0.72171544453537784,0.32612433891759668
+categorical__OnlineSecurity_No,categorical,OnlineSecurity,No,,0.11802490234865674,1.1252721329374276,0.11802490234865674
+categorical__OnlineSecurity_No internet service,categorical,OnlineSecurity,No internet service,,-0.32612433891759668,0.72171544453537784,0.32612433891759668
+categorical__OnlineSecurity_Yes,categorical,OnlineSecurity,Yes,,-0.2388965874642881,0.78749631515284391,0.2388965874642881
+categorical__OnlineBackup_No,categorical,OnlineBackup,No,,-0.014705132778264515,0.985402459654107,0.014705132778264515
+categorical__OnlineBackup_No internet service,categorical,OnlineBackup,No internet service,,-0.32612433891759668,0.72171544453537784,0.32612433891759668
+categorical__OnlineBackup_Yes,categorical,OnlineBackup,Yes,,-0.10616655233771854,0.89927485927236928,0.10616655233771854
+categorical__DeviceProtection_No,categorical,DeviceProtection,No,,-0.084035451846524362,0.91939866113712299,0.084035451846524362
+categorical__DeviceProtection_No internet service,categorical,DeviceProtection,No internet service,,-0.32612433891759668,0.72171544453537784,0.32612433891759668
+categorical__DeviceProtection_Yes,categorical,DeviceProtection,Yes,,-0.036836233269384656,0.96383396636249341,0.036836233269384656
+categorical__TechSupport_No,categorical,TechSupport,No,,0.089580412806894466,1.0937152784918309,0.089580412806894466
+categorical__TechSupport_No internet service,categorical,TechSupport,No internet service,,-0.32612433891759668,0.72171544453537784,0.32612433891759668
+categorical__TechSupport_Yes,categorical,TechSupport,Yes,,-0.21045209792247044,0.81021786534279738,0.21045209792247044
+categorical__StreamingTV_No,categorical,StreamingTV,No,,-0.26032147722441418,0.77080375011878044,0.26032147722441418
+categorical__StreamingTV_No internet service,categorical,StreamingTV,No internet service,,-0.32612433891759668,0.72171544453537784,0.32612433891759668
+categorical__StreamingTV_Yes,categorical,StreamingTV,Yes,,0.13944979210878927,1.1496410832145745,0.13944979210878927
+categorical__StreamingMovies_No,categorical,StreamingMovies,No,,-0.26057805719661009,0.77060600268410695,0.26057805719661009
+categorical__StreamingMovies_No internet service,categorical,StreamingMovies,No internet service,,-0.32612433891759668,0.72171544453537784,0.32612433891759668
+categorical__StreamingMovies_Yes,categorical,StreamingMovies,Yes,,0.1397063720806489,1.149936095936914,0.1397063720806489
+categorical__Contract_Month-to-month,categorical,Contract,Month-to-month,,0.8196333869281307,2.2696675951770739,0.8196333869281307
+categorical__Contract_One year,categorical,Contract,One year,,-0.025797175741349623,0.97453272844327377,0.025797175741349623
+categorical__Contract_Two year,categorical,Contract,Two year,,-1.2408322352203545,0.28914348238886362,1.2408322352203545
+categorical__PaperlessBilling_No,categorical,PaperlessBilling,No,,-0.4148114660866975,0.66046478897886274,0.4148114660866975
+categorical__PaperlessBilling_Yes,categorical,PaperlessBilling,Yes,,-0.032184557947063271,0.96832785298613633,0.032184557947063271
+categorical__PaymentMethod_Bank transfer (automatic),categorical,PaymentMethod,Bank transfer (automatic),,-0.21633124982161231,0.80546844639882165,0.21633124982161231
+categorical__PaymentMethod_Credit card (automatic),categorical,PaymentMethod,Credit card (automatic),,-0.24843156833286092,0.78002323729932732,0.24843156833286092
+categorical__PaymentMethod_Electronic check,categorical,PaymentMethod,Electronic check,,0.16886130916543671,1.1839559237015151,0.16886130916543671
+categorical__PaymentMethod_Mailed check,categorical,PaymentMethod,Mailed check,,-0.15109451504406649,0.8597664339565052,0.15109451504406649
+interaction__tenure_x_Contract_One year,interaction,tenure,One year,Contract,0.57135801318087998,1.7706700126541082,0.57135801318087998
+interaction__tenure_x_Contract_Two year,interaction,tenure,Two year,Contract,0.99327211772613755,2.7000549312915849,0.99327211772613755
+interaction__MonthlyCharges_x_Contract_One year,interaction,MonthlyCharges,One year,Contract,-0.020551401688841082,0.97965833908718525,0.020551401688841082
+interaction__MonthlyCharges_x_Contract_Two year,interaction,MonthlyCharges,Two year,Contract,-0.26704683829025233,0.76563720948767766,0.26704683829025233
