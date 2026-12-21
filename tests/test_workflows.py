@@ -13,6 +13,7 @@ from churn.artifacts import run_output
 from churn.cleaning import CATEGORICAL_FEATURES, clean_features, clean_target
 from churn.data_io import read_csv
 from churn.eda import summarize
+from churn.features import build_pipeline
 
 MAIN = Path(__file__).resolve().parents[1] / "main.py"
 
@@ -85,6 +86,22 @@ level = "INFO"
         frame.loc[0, "Churn"] = ""
         with self.assertRaisesRegex(ValueError, "labels must be Yes or No"):
             clean_target(frame)
+
+    def test_blank_total_charges_are_zero_only_for_zero_tenure(self) -> None:
+        frame = read_csv(self.data_path)
+        frame.loc[1, "TotalCharges"] = " "
+        frame.loc[2, "tenure"] = "0"
+        frame.loc[3, ["tenure", "TotalCharges"]] = [" ", " "]
+        frame.loc[4, ["tenure", "TotalCharges"]] = ["0", ""]
+
+        before_imputation = build_pipeline(42, {})[:-2].fit_transform(frame)
+
+        self.assertEqual(before_imputation.loc[0, "TotalCharges"], 0.0)
+        self.assertTrue(pd.isna(before_imputation.loc[1, "TotalCharges"]))
+        self.assertEqual(before_imputation.loc[2, "TotalCharges"], 100.0)
+        self.assertTrue(pd.isna(before_imputation.loc[3, "TotalCharges"]))
+        self.assertEqual(before_imputation.loc[4, "TotalCharges"], 0.0)
+        self.assertEqual(frame.loc[0, "TotalCharges"], " ")
 
     def test_eda_cli_and_logging(self) -> None:
         execution = self.run_cli("eda")

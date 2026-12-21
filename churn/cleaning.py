@@ -49,6 +49,13 @@ def clean_features(frame: pd.DataFrame) -> pd.DataFrame:
     return cleaned
 
 
+def fill_zero_tenure_total_charges(cleaned_features: pd.DataFrame) -> pd.DataFrame:
+    zero_tenure = cleaned_features["tenure"].eq(0).fillna(False)
+    total_charges = cleaned_features["TotalCharges"]
+    filled = total_charges.mask(zero_tenure & total_charges.isna(), 0.0)
+    return cleaned_features.assign(TotalCharges=filled)
+
+
 def clean_target(frame: pd.DataFrame) -> pd.Series:
     if TARGET not in frame.columns:
         raise ValueError(f"Missing target column: {TARGET}")
